@@ -205,7 +205,6 @@ Instead, a set of `.png` images will be saved to disk ready for upload to the ev
 
 [//]: # (| MViTDepth tiny |           0.5           |     1.3M     |   0.9    |)
 
-[//]: # ()
 
 
 ## Contact us 
